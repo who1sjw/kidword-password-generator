@@ -3,6 +3,7 @@
 A cross-platform desktop application (Electron + Vite + React + TypeScript) that generates memorable, cryptographically random passphrases from 350+ simple, everyday English words that kids know.
 
 Example output: **`D0g-snow-fly-the-playground`**
+<img width="1578" height="1948" alt="image" src="https://github.com/user-attachments/assets/0cf62265-98c3-442e-83d4-da3c44e329bd" />
 
 ---
 
