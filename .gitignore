@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build outputs & packaged installers (uploaded via GitHub Releases)
+dist/
+release/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
